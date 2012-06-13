@@ -4,4 +4,4 @@ TS is part of an exploration for representing supply and demand in terms of reso
 
 More info coming soon. 
 
-![TS Icon](http://www.tradeandshare.com/v/1/theme/select_none/ts_icon_256x256.png)
+![TS Icon](http://tso.vaskos.com/v/1/theme/select_none/ts_icon_256x256.png)
