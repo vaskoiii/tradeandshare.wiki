@@ -2,6 +2,8 @@ Welcome to the tradeandshare (TS) wiki!
 
 TS is part of an exploration for representing supply and demand in terms of resources rather than monetary value.
 
+Ideally future development would focus on decentralizing the current model.
+
 View a demo and see more documentation at:
 
 [http://tso.vaskos.com/](http://tso.vaskos.com/)
