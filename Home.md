@@ -4,7 +4,7 @@ TS is part of an exploration for representing supply and demand in terms of reso
 
 View a demo and see more documentation at:
 
-[http://tso.vaskos.com/](http://tso.vaskos.com/)
+[http://tso.vaskos.com/about_doc]
 
 ![TS Icon](http://tso.vaskos.com/v/1/theme/select_none/ts_icon_256x256.png)
 
