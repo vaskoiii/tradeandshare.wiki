@@ -10,4 +10,4 @@ View a demo and see more documentation at:
 
 Current development is looking into integration with RetroShare. An open-source, cross-platform, friend-2-friend, secure, decentralized communication platform. See:
 
-[http://retroshare.sourceforge.net/]
+[http://retroshare.sourceforge.net]
