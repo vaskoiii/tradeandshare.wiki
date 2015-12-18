@@ -7,7 +7,6 @@ View a demo and see more documentation at:
 [http://tso.vaskos.com/about_doc]
 
 ![TS Icon](http://tso.vaskos.com/v/1/theme/select_none/ts_icon_256x256.png)
-
-Current development is looking into integration with RetroShare. An open-source, cross-platform, friend-2-friend, secure, decentralized communication platform. See:
+TS is inspired by RetroShare, an open-source, cross-platform, friend-2-friend, secure, decentralized communication platform. See:
 
 [http://retroshare.sourceforge.net]
